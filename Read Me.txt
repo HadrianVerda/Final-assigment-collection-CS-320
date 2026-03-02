@@ -1,0 +1,9 @@
+//During this project I learnbed about the importance of ensuring software is fully tested . To ensure software security and stability testers preform comprehensive test to ensure quality. 
+// by doing so software testers ensure that code is secure and safe for release in the consumer market
+
+// we interpret the users needs through thorough research and a understanding of the enviroment our software exists in. Furthermorew as a software tester we can ensure thjat our code meets customer satisfaction by ensuring 90% test coverage.
+// software  testing is a very important process ensuring code meets standard is the best way to meet customer expecations witrhin a field.  we can interpret the needs of the user through interacting and testing hoiw the user interact with our
+// system.
+
+// I take a bottom up strategy when designing software which prioritizes the security and user needs above all else. a secure foundation is the only way to effectively 
+  
